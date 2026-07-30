@@ -1,0 +1,18 @@
+# Executables
+*.exe
+*.out
+
+# VS Code
+.vscode/
+
+# Competitive Programming Helper
+.cph/
+
+# Object files
+*.o
+*.obj
+
+# Build files
+*.dll
+*.a
+*.lib
